@@ -1,4 +1,4 @@
-# Python Academic Projects (SDS 105)
+# Python Academic Projects Smart Student Assistant
 
 A collection of Python applications developed during the Algorithms & Programming I course at SDU University. These projects demonstrate core programming concepts, modular design, and algorithmic thinking.
 
